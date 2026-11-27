@@ -1,0 +1,14 @@
+name: Mcpg
+version: '1.0-SNAPSHOT'
+main: com.randreward.RandReward
+api-version: '1.20'
+description: RandReward 抽奖插件（CrazyCrates 风格动画）
+
+commands:
+  RandReward:
+    description: 抽奖主命令
+    usage: /RandReward help
+
+permissions:
+  RandReward.admin:
+    default: op
